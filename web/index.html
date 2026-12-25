@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CUAnything · Workbench</title>
+<link rel="stylesheet" href="/static/css/office.css">
+</head>
+<body>
+<header id="topbar">
+  <div class="brand">CUAnything</div>
+  <div id="apptitle"></div>
+  <div class="spacer"></div>
+  <div id="clock"></div>
+  <div id="demo-controls" hidden>
+    <button id="btn-instr" class="ghost">Instruction</button>
+    <button id="btn-tasks" class="ghost">Tasks</button>
+    <button id="btn-eval" class="primary">Evaluate</button>
+  </div>
+  <button id="btn-recent" class="ghost" hidden>Recent changes</button>
+  <div id="me" title="Signed in">agent@company.example.com</div>
+</header>
+<nav id="rail"></nav>
+<main id="main"><div class="empty">Loading…</div></main>
+<div id="toast"></div>
+<aside id="save-receipt" aria-label="Saved changes" hidden></aside>
+<div id="overlay" hidden></div>
+<script src="/static/js/core.js"></script>
+<script src="/static/js/apps/generic.js"></script>
+<script src="/static/js/apps/rest.js"></script>
+<script src="/static/js/apps/officeqa.js"></script>
+<script src="/static/js/apps/mail.js"></script>
+<script src="/static/js/apps/chat.js"></script>
+<script src="/static/js/apps/sheets.js"></script>
+<script src="/static/js/apps/drive.js"></script>
+<script src="/static/js/apps/calendar.js"></script>
+<script src="/static/js/apps/crm.js"></script>
+<script src="/static/js/boot.js"></script>
+</body>
+</html>

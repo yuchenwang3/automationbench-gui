@@ -1,0 +1,39 @@
+cff-version: 1.2.0
+message: "If you use CUAnything, please cite our paper."
+title: "AutomationBench-GUI (CUAnything)"
+type: software
+license: Apache-2.0
+repository-code: "https://github.com/yuchenwang3/automationbench-gui"
+authors:
+  - family-names: Wang
+    given-names: Yuchen
+  - family-names: Xing
+    given-names: Xiaoying
+  - family-names: Liu
+    given-names: Tianyu
+  - family-names: Shi
+    given-names: Kunyu
+url: "https://yuchenwang3.github.io/projects/cuanything/"
+keywords:
+  - computer use
+  - graphical user interfaces
+  - benchmark design
+  - AutomationBench
+  - AutomationBench-GUI
+  - OfficeQA
+preferred-citation:
+  type: article
+  title: "CUAnything: Turning Programmatic Workflows into Computer-Use Environments"
+  authors:
+    - family-names: Wang
+      given-names: Yuchen
+    - family-names: Xing
+      given-names: Xiaoying
+    - family-names: Liu
+      given-names: Tianyu
+    - family-names: Shi
+      given-names: Kunyu
+  journal: arXiv
+  year: 2026
+  doi: "10.48550/arXiv.2612.02927"
+  url: "https://arxiv.org/abs/2612.02927"

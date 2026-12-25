@@ -1,0 +1,38 @@
+[project]
+name = "cuanything"
+version = "0.2.0"
+license = "Apache-2.0"
+readme = "README.md"
+description = "Graphical workbenches for screenshot-based evaluation on AutomationBench and OfficeQA"
+requires-python = ">=3.13,<3.15"
+dependencies = [
+  "automation-bench==1.0.6",
+  "fastapi>=0.115,<1",
+  "uvicorn>=0.34,<1",
+  "playwright==1.63.0",
+]
+
+[project.urls]
+Homepage = "https://yuchenwang3.github.io/projects/cuanything/"
+Repository = "https://github.com/yuchenwang3/automationbench-gui"
+Paper = "https://arxiv.org/abs/2612.02927"
+
+[project.optional-dependencies]
+test = ["pytest>=8,<10", "httpx>=0.28,<1", "pillow>=11,<13"]
+
+[tool.uv]
+package = false
+
+[tool.uv.sources]
+automation-bench = { path = "vendor/automationbench", editable = true }
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
+
+[tool.ruff]
+line-length = 105
+extend-exclude = ["vendor", "cuanything/officeqa_reward.py"]
+
+[tool.ruff.lint]
+select = ["E4", "E7", "E9", "F", "I"]

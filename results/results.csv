@@ -1,0 +1,7 @@
+model,automationbench_gui_full_pct,automationbench_gui_partial_pct,officeqa_gui_exact_pct
+Gemini 4 Argon,65.50,91.08,78.05
+GPT-6.1 Sol,55.83,83.23,73.58
+GPT-6 Astra,54.83,83.74,73.17
+Kimi K3,40.67,59.56,66.67
+Qwen3.8 Max,35.50,59.77,58.54
+DeepSeek V4.1 Flash,9.17,29.62,60.16
